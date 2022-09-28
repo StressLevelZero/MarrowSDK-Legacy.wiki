@@ -1,0 +1,70 @@
+# ![Icon](Images/crate-avatar.png) Avatar Crates
+
+Avatars alter the player's appearance, size, strength and speed.
+
+#### Avatar Requirements
+* Bonelab Avatars use the Unity Mecanim Animaiton System
+* The Avatar must be a Humanoid and requires the following minimum Rig bone structure
+   * Hands with at least three Fingers
+   * Chest
+   * Shoulder
+   * Neck
+   * Two Eyes **or** an Eye Center Override transform
+
+**TODO** Add link to video tutorial once published/public.
+
+1. Import the desired avatar into the Unity project.  This is typically a .fbx file. (The Autodesk Filmbox format is readily exported by Unity, Blender, ZBrush, etc. and contains animation and model geometry data.)   It is recommended to place each avatar .fbx into its own folder as a later step will extract its textures and add extra files and folders alongside the .fbx file.
+2. Select the FBX from the Project window.  In the `Rig` tab in the Inspector, set the *Animation Type* from Generic to **Humanoid** and ensure the Avatar Definition is set to `Create From This Model`, then click Apply.
+
+![Image](./Images/Avatar/avatar_basic_fbx_select.png)
+
+If Unity is unable to automatically map the bones, click the `Configure` button on the `Rig` tab and manually map the bones to their appropriate fields.
+
+**Rig with No Eye Bones and Full Hands**
+
+![Image](./Images/Avatar/avatar_basic_bodybones.png) ![Image](./Images/Avatar/avatar_basic_headbones.png) ![Image](./Images/Avatar/avatar_basic_lefthand.png)
+
+**Rig with Eye Bones and Partial Hands**
+
+![Image](./Images/Avatar/avatar_strong_body.png) ![Image](./Images/Avatar/avatar_strong_eyebones.png) ![Image](./Images/Avatar/avatar_strong_lefthand.png)
+
+3. If no materials are visible on the Avatar, click the `Materials` tab in the Inspector and choose *Use External Materials (Legacy)* from the `Location` dropdown menu.  This will automatically extract textures and materials into the folder with the .fbx and assign them to the model.  This step can also be done manually, if desired.
+
+![Image](./Images/Avatar/avatar_basic_external_mats.png)
+
+4. When choosing the *Use External Materials (Legacy)* option, Unity may prompt about the need to fix the model's NormalMap.  Click Fix Now.
+
+![Image](./Images/Avatar/avatar_basic_normalmapfix.png)
+
+5. Create a GameObject out of the FBX by dragging the FBX from the Project Window into the Scene view and reset the position of the GameObject's Transform to ensure it is at the origin (0,0,0).  
+6. Turn this GameObject into its own Prefab by dragging it back into the Project Window.  If prompted between creating a Variant or an Original Prefab, select Original Prefab.
+7. Open the Prefab by selecting it in the hierarchy and then clicking Open Prefab in the Inspector. This will allow direct editing of the prefab's contents.
+8. Add an [Avatar](AvatarScript) script to your Avatar Prefab.  Detailed setup of the Avatar script is available [here](AvatarScript), but only a few fields are required to get an Avatar imported into Bonelab.
+9. At a minimum, add at least one element to the *Body Meshes* list and select the model's Skinned Mesh Renderer.  If the model has seperate *Head* or *Hair* meshes, add those to the appropriate list.
+10. Only the *Wrist bones* are **required** for basic Avatar functionality.  However, many models will not have specific *Wrist* bones, so use the bone that best fits (a model's *Hand* bone usually works well for the *Wrist* field).  
+11. Avatars that lack any of the required bones will display a large red dot near their mesh in Scene View.  This will be common for models that do not have *Eye* bones.  A red dot will be displayed until an `Eye Center Override` is provided.
+
+![Image](./Images/Avatar/avatar_basic_minimum_fields_noeyeoverride.png)
+
+12. Create an `Eye Center Override` by adding an `Empty GameObject` to the root of the Avatar prefab.  Position the "EyeCenterOverride" GameObject at the front of the model's face, between its eyes.
+
+![Image](./Images/Avatar/avatar_basic_create_eyeoverride.png)
+
+13. Once all required bones and eye override (if needed) are in place, a set of gizmos, appearing as elipses and dots will be displayed around the model.
+
+![Image](./Images/Avatar/avatar_basic_eyeoverride.png)
+
+14. Click `HardTorso Handles` and adjust the gizmos by clicking and dragging the dots until they roughly line up with the countours of the avatar's mesh.  Getting these gizmos to closely fit the model will avoid visual clipping issues in-game.
+15. Select the Pallet in the Asset Warehouse (Stress Level Zero -> Void Tools -> Asset Warehouse if the AW is not visible).
+16. Click `Add Crate` in the Pallet's Inspector.
+17. Select the `Avatar Crate` type from the dropdown menu, provide a Crate Title and select the Avatar prefab as the Asset Reference.
+
+![Image](./Images/Avatar/avatar_basic_addcrate.png)
+
+18. Select the added Avatar in the Asset Warehouse and click `Generate Packed Assets` to create a rough preview of the model.  
+19. Pack the Pallet into a mod using the `Pack (Pallet Name)` button in the Asset Warehouse or by selecting the Pallet in the Asset Warehouse and clicking `Pack Pallet`.
+20. In the File Explorer window that appears, copy the folder into your Bonelab `Mods` folder (default: AppData\LocalLow\Stress Level Zero\BONELAB\MODS).
+21. Launch the game, enter a map, bring up the Avatars menu by holding B or Y and selecting `Avatars`, then select your custom Avatar.
+
+![Image](./Images/Avatar/avatar_basic_ingame.png)
+

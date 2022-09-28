@@ -1,1 +1,48 @@
-hewo and wewcome to the mawwow sdk wiki!! :zany_face:
+# MarrowSDK
+Welcome to the MarrowSDK Wiki.  This is a (soon to be) public resource containing usage documentation for the MarrowSDK.
+
+## How to create a Mod
+- [Requirements](#requirements)
+- [Project Setup](#project-setup)
+- [Creating a Pallet / Crates](PalletsAndCrates)
+  - [Spawnable Crate](Spawnables)
+  - [Avatar Crate](Avatars)
+  - [Level Crate](Levels)
+- [GameObject Workflow](GameObjectWorkflow)
+- [Pallet Packing / Mod Installation](BuildPallet)
+- [SplineJoint](SplineJoint)
+
+Requirements
+---
+* Unity Version `2021.3.5f1`
+* Universal Render Pipeline (URP) Version `12.1.7` or higher
+  * Only URP compatible shaders will render properly
+* Basic Unity Knowledge
+
+Project Setup
+---
+1. [Download and install](https://unity3d.com/get-unity/download/archive) Unity `2021.3.5f1`  The [Unity Hub](https://unity3d.com/get-unity/download) is recommended to help manage different versions of Unity and multiple projects.
+2. Create a new `3D (URP)` project for your mod.  If this step is skipped, you can add the URP later, see Appendix A.
+3. **If building for Quest**, select `File → Build Settings → Android → Switch Platform`
+4. Import the MarrowSDK (This step can be re-run to update the MarrowSDK when needed)
+   1. Window → Package Manager
+   2. Select `+` → `Add package from git URL... ` → `https://github.com/StressLevelZero/Marrow-Mod-SDK.git`
+5. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
+6. In the Validation window, click the `Fix All` button.
+   * If the validator hangs on Installing SLZ-URP or shows no progress for more than 1 minute, close and reopen Unity, then click `Fix All` in the Marrow Project Validation window once again to resolve and complete the installation.
+
+   * If you encounter issues after building a mod, verify that the rendering mode is set properly: Edit → Project Settings → Player → XR Settings → Set "Stereo Rendering Mode" to "Single Pass Instanced" for Windows builds. **(If building for Quest, set to "Single Pass", not Instanced)**
+
+## License
+MarrowSDK [License](License)
+
+## Appendix A
+Install `Universal RP 12.1.7` or higher from the Package Manager
+   1. Window → Package Manager
+   2. Search "Universal" and install the package named `Universal RP`
+   3. Create the Universal Render Pipeline Asset
+      1. Select `Assets → Create → Rendering → Universal Render Pipeline → Pipeline Asset`
+   4. Add the URP Asset to the project settings
+      1. `Edit → Project Settings → Graphics`
+      2. Add the asset to the `Scriptable Render Pipeline Settings` field
+   * For more details on using URP, check the [Unity Docs](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.6/manual/InstallURPIntoAProject.html)
