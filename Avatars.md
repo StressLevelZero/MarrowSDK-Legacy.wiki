@@ -65,8 +65,8 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
 [![Image](./Images/Avatar/avatar_basic_eyeoverride.png)](./Images/Avatar/avatar_basic_eyeoverride.png)
 
-2. Click `HardTorso Handles` and adjust the gizmos by clicking and dragging the dots until they roughly line up with the countours of the avatar's mesh.  Getting these gizmos to closely fit the model will avoid visual clipping issues in-game.
-3. Click `Modify Soft Bits` to adjust the handles used for the preview soft-body system for breasts.  This system will eventually include the abdomen, groin, upper/lower back and butt.
+2. Click `Edit Body` and adjust the gizmos by clicking and dragging the dots until they roughly line up with the countours of the avatar's mesh.  Getting these gizmos to closely fit the model will avoid visual clipping issues in-game.
+3. Click `Edit Soft Body` to adjust the handles used for the preview soft-body system for breasts.  This system will eventually include the abdomen, groin, upper/lower back and butt.
 
 ![Image](./Images/Avatar/avatar_ideal_gizmos.png)
 
