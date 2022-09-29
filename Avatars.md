@@ -36,7 +36,8 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 
 4. When choosing the *Use External Materials (Legacy)* option, Unity may prompt about the need to fix the model's NormalMap.  Click Fix Now.
 
-![Image](./Images/Avatar/avatar_basic_normalmapfix.png)
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/avatar_basic_normalmapfix.png)](./Images/Avatar/avatar_basic_normalmapfix.png)
 
 5. Create a GameObject out of the FBX by dragging the FBX from the Project Window into the Scene view and reset the position of the GameObject's Transform to ensure it is at the origin (0,0,0).  
 6. Turn this GameObject into its own Prefab by dragging it back into the Project Window.  If prompted between creating a Variant or an Original Prefab, select Original Prefab.
@@ -49,17 +50,20 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 3. Only the *Wrist bones* are **required** for basic Avatar functionality.  However, many models will not have specific *Wrist* bones, so use the bone that best fits (a model's *Hand* bone usually works well for the *Wrist* field).  
 4. Avatars that lack any of the required bones or have empty Wrist fields in the Avatar script will display a large red dot near their mesh in Scene View.  This will be common for models that do not have *Eye* bones.  A red dot will be displayed until an `Eye Center Override` is provided.
 
-![Image](./Images/Avatar/avatar_basic_minimum_fields_noeyeoverride.png)
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/avatar_basic_minimum_fields_noeyeoverride.png)](./Images/Avatar/avatar_basic_minimum_fields_noeyeoverride.png)
 
 5. Create an `Eye Center Override` by adding an `Empty GameObject` to the root of the Avatar prefab.  Position the "EyeCenterOverride" GameObject at the front of the model's face, between its eyes.
 
-![Image](./Images/Avatar/avatar_basic_create_eyeoverride.png)
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/avatar_basic_create_eyeoverride.png)](./Images/Avatar/avatar_basic_create_eyeoverride.png)
 
 ## Fine-Tuning the Avatar
 
 1. Once all required bones and eye override (if needed) are in place, a set of gizmos, appearing as elipses and dots will be displayed around the model.
 
-![Image](./Images/Avatar/avatar_basic_eyeoverride.png)
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/avatar_basic_eyeoverride.png)](./Images/Avatar/avatar_basic_eyeoverride.png)
 
 2. Click `HardTorso Handles` and adjust the gizmos by clicking and dragging the dots until they roughly line up with the countours of the avatar's mesh.  Getting these gizmos to closely fit the model will avoid visual clipping issues in-game.
 3. Click `Modify Soft Bits` to adjust the handles used for the preview soft-body system for breasts.  This system will eventually include the abdomen, groin, upper/lower back and butt.
@@ -72,11 +76,16 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 2. Click `Add Crate` in the Pallet's Inspector.
 3. Select the `Avatar Crate` type from the dropdown menu, provide a Crate Title and select the Avatar prefab as the Asset Reference.
 
-![Image](./Images/Avatar/avatar_basic_addcrate.png)
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/avatar_basic_addcrate.png)](./Images/Avatar/avatar_basic_addcrate.png)
 
 4. Select the added Avatar in the Asset Warehouse and click `Generate Packed Assets` to create a rough preview of the model.  
 5. Pack the Pallet into a mod using the `Pack (Pallet Name)` button in the Asset Warehouse or by selecting the Pallet in the Asset Warehouse and clicking `Pack Pallet`.
-6. In the File Explorer window that appears, copy the folder into your Bonelab `Mods` folder (default: AppData\LocalLow\Stress Level Zero\BONELAB\MODS).
+6. In the File Explorer window that appears, copy the folder into your Bonelab `Mods` folder.  
+   * The PC default is `C:\[username]\AppData\LocalLow\Stress Level Zero\BONELAB\MODS`.  
+   * If installing locally to Quest 2, connect the headset with a Link cable, `Allow Files` from the connected device when prompted in the headset, then on the PC, navigate to:  
+   `This PC\Quest 2\Internal shared storage\Android\data\com.StressLevelZero.BONELAB\files\Mods` 
+   and copy the folder generated during the Pack Pallet process to it.
 7. Launch the game, enter a map other than Main Menu, bring up the Avatars menu by holding B or Y and selecting `Avatars`, then select your custom Avatar.
 
 ![Image](./Images/Avatar/avatar_basic_ingame.png)

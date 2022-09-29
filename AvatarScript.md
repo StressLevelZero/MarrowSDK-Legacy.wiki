@@ -1,5 +1,5 @@
-# Avatar Proxy
-Defines extra values needed for Marrow Avatars
+# Avatar Script Detailed Completion
+In-depth documentation on setting up Marrow Avatars will go here (examples that match the fidelity of BL Avatars with extra bones, extra tips on fine-tuning, etc.).
 
 #### Avatar Required Settings
 Settings required for the avatar to function.
@@ -26,4 +26,4 @@ Defines the avatars "hourglass" figure that should have the gizmo wrap around th
 - Waist Ellipse X
 - Hips Ellipse X
 
-![Image](Images/AvatarProxy.png)
+
