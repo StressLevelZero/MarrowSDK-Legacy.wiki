@@ -21,14 +21,18 @@ Requirements
 
 Project Setup
 ---
-1. [Download and install](https://unity3d.com/get-unity/download/archive) Unity `2021.3.5f1`  The [Unity Hub](https://unity3d.com/get-unity/download) is recommended to help manage different versions of Unity and multiple projects.
-2. Create a new `3D (URP)` project for your mod.  If this step is skipped, you can add the URP later, see Appendix A.
-3. **If building for Quest**, select `File → Build Settings → Android → Switch Platform`
-4. Import the MarrowSDK (This step can be re-run to update the MarrowSDK when needed)
+1. [Download](https://unity3d.com/get-unity/download/archive) Unity `2021.3.5f1`  The [Unity Hub](https://unity3d.com/get-unity/download) is recommended to help manage different versions of Unity and multiple projects.
+2. When installing Unity `2021.3.5f1`, be sure to include the following modules: Under Platforms, select *Android Build Support* and it's sub-items, *Android SDK & NDK Tools* and the *OpenJDK*.  Lower down the list, add *Windows Build Support (IL2CPP)*.
+
+![Image](./Images/UnityProjectModules/android_platform.png) ![Image](./Images/UnityProjectModules/windows_platform.png)
+
+3. Create a new `3D (URP)` project for your mod.  If this step is skipped, you can add the URP later, see Appendix A.
+4. **If building for Quest**, select `File → Build Settings → Android → Switch Platform`
+5. Import the MarrowSDK (This step can be re-run to update the MarrowSDK when needed)
    1. Window → Package Manager
-   2. Select `+` → `Add package from git URL... ` → `https://github.com/StressLevelZero/Marrow-Mod-SDK.git`
-5. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
-6. In the Validation window, click the `Fix All` button.
+   2. Select `+` → `Add package from git URL... ` → `https://github.com/StressLevelZero/MarrowSDK.git`
+6. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
+7. In the Validation window, click the `Fix All` button.
    * If the validator hangs on Installing SLZ-URP or shows no progress for more than 1 minute, close and reopen Unity, then click `Fix All` in the Marrow Project Validation window once again to resolve and complete the installation.
 
    * If you encounter issues after building a mod, verify that the rendering mode is set properly: Edit → Project Settings → Player → XR Settings → Set "Stereo Rendering Mode" to "Single Pass Instanced" for Windows builds. **(If building for Quest, set to "Single Pass", not Instanced)**
