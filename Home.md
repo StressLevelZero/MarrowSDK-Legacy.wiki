@@ -15,8 +15,7 @@ Welcome to the MarrowSDK Wiki.  This is a (soon to be) public resource containin
 Requirements
 ---
 * Unity Version `2021.3.5f1`
-* Universal Render Pipeline (URP) Version `12.1.7` or higher
-  * Only URP compatible shaders will render properly
+  * Only SLZ-URP compatible shaders will render properly
 * Basic Unity Knowledge
 
 Project Setup
@@ -26,7 +25,7 @@ Project Setup
 
 ![Image](./Images/UnityProjectModules/android_platform.png) ![Image](./Images/UnityProjectModules/windows_platform.png)
 
-3. Create a new `3D (URP)` project for your mod.  If this step is skipped, you can add the URP later, see Appendix A.
+3. Create a new `3D (URP)` project for your mod.  
 4. **If building for Quest 2**, select `File → Build Settings → Android → Switch Platform`
 5. Import the three required Packages using the Package Manager
    1. Window → Package Manager.  In the upper-left corner, Select `+` → `Add package from git URL...` for each of the following links:
@@ -41,13 +40,3 @@ Project Setup
 ## License
 MarrowSDK [License](License)
 
-## Appendix A
-Install `Universal RP 12.1.7` or higher from the Package Manager
-   1. Window → Package Manager
-   2. Search "Universal" and install the package named `Universal RP`
-   3. Create the Universal Render Pipeline Asset
-      1. Select `Assets → Create → Rendering → Universal Render Pipeline → Pipeline Asset`
-   4. Add the URP Asset to the project settings
-      1. `Edit → Project Settings → Graphics`
-      2. Add the asset to the `Scriptable Render Pipeline Settings` field
-   * For more details on using URP, check the [Unity Docs](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.6/manual/InstallURPIntoAProject.html)
