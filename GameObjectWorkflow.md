@@ -7,8 +7,8 @@
    * Art
       * All meshes for the object should be their own separate GameObject in here
    * Colliders
-      * All Colliders should be their own separate GameObjects in here (Along with per-collider [Grips](Proxies#grip-proxy) on the same GameObject)
-   * Grips
+      * All Colliders should be their own separate GameObjects in here (Along with per-collider Grips on the same GameObject)
+   * Grips (Pending SDK feature)
       * This is for additional grips that will likely use trigger colliders to define their size
 
 ![Image](Images/GameObjectWorkflow.png)
