@@ -20,21 +20,22 @@ Requirements
 
 Project Setup
 ---
-1. [Download](https://unity3d.com/get-unity/download/archive) Unity `2021.3.5f1`  The [Unity Hub](https://unity3d.com/get-unity/download) is recommended to help manage different versions of Unity and multiple projects.
-2. When installing Unity `2021.3.5f1`, be sure to include the following modules: Under Platforms, select *Android Build Support* and it's sub-items, *Android SDK & NDK Tools* and the *OpenJDK*.  Lower down the list, add *Windows Build Support (IL2CPP)*.
+1. Ensure [Git is installed](https://git-scm.com/downloads) before launching Unity.
+2. [Download](https://unity3d.com/get-unity/download/archive) Unity `2021.3.5f1`  The [Unity Hub](https://unity3d.com/get-unity/download) is recommended to help manage different versions of Unity and multiple projects.
+3. When installing Unity `2021.3.5f1`, be sure to include the following modules: Under Platforms, select *Android Build Support* and it's sub-items, *Android SDK & NDK Tools* and the *OpenJDK*.  Lower down the list, add *Windows Build Support (IL2CPP)*.
 
 ![Image](./Images/UnityProjectModules/android_platform.png) ![Image](./Images/UnityProjectModules/windows_platform.png)
 
-3. Create a new `3D (URP)` project for your mod.  
-4. **If building for Quest 2**, select `File → Build Settings → Android → Switch Platform`
-5. Import the three required Packages using the Package Manager
+4. Create a new `3D (URP)` project for your mod.  
+5. **If building for Quest 2**, select `File → Build Settings → Android → Switch Platform`
+6. Import the three required Packages using the Package Manager.  If this is the first time using Unity's `Add package from git URL...` feature, the Windows firewall may prompt to allow Git.
    1. Window → Package Manager.  In the upper-left corner, Select `+` → `Add package from git URL...` for each of the following links:
    2. `https://github.com/StressLevelZero/Custom-RenderPipelineCore.git`
    3. `https://github.com/StressLevelZero/Custom-URP.git#Bonelab`
    4. `https://github.com/StressLevelZero/MarrowSDK.git`
    5. Note that the MarrowSDK can be re-imported as needed in order to update it.
-6. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
-7. In the Validation window, click the `Fix All` button.
+7. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
+8. In the Validation window, click the `Fix All` button.
    * If you encounter issues after building a mod, verify that the rendering mode is set properly: Edit → Project Settings → Player → XR Settings → Set "Stereo Rendering Mode" to "Single Pass Instanced" for Windows builds. **(If building for Quest, set to "Single Pass", not Instanced)**
 
 ## License
