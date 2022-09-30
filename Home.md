@@ -36,7 +36,6 @@ Project Setup
    5. Note that the MarrowSDK can be re-imported as needed in order to update it.
 7. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
 8. In the Validation window, click the `Fix All` button.
-   * If you encounter issues after building a mod, verify that the rendering mode is set properly: Edit → Project Settings → Player → XR Settings → Set "Stereo Rendering Mode" to "Single Pass Instanced" for Windows builds. **(If building for Quest, set to "Single Pass", not Instanced)**
 
 ## License
 MarrowSDK [License](License)
