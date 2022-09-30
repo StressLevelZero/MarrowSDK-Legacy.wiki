@@ -82,7 +82,7 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 4. Select the added Avatar in the Asset Warehouse and click `Generate Packed Assets` to create a rough preview of the model.  
 5. Pack the Pallet into a mod using the `Pack (Pallet Name)` button in the Asset Warehouse or by selecting the Pallet in the Asset Warehouse and clicking `Pack Pallet`.
 6. In the File Explorer window that appears, copy the folder into your Bonelab `Mods` folder.  
-   * The PC default is `C:\[username]\AppData\LocalLow\Stress Level Zero\BONELAB\MODS`.  
+   * The PC default is `C:\Users\[username]\AppData\LocalLow\Stress Level Zero\BONELAB\MODS`.  
    * If installing locally to Quest 2, connect the headset with a Link cable, `Allow Files` from the connected device when prompted in the headset, then on the PC, navigate to:  
    `This PC\Quest 2\Internal shared storage\Android\data\com.StressLevelZero.BONELAB\files\Mods` 
    and copy the folder generated during the Pack Pallet process to it.
