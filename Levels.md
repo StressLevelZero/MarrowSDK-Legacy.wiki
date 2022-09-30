@@ -1,6 +1,6 @@
 # ![Icon](Images/crate-level.png) Level Crate
 
-### A Chunk Loading Primer
+### A Level Creation Primer
 
 Bonelab levels are a Unity Scene that contains the geometry, textures, lighting, reflection probes, light probes, triggers, events and other information like Spawnables Crate Placers.  Each level must contain at least one *Player Spawner*.
 
