@@ -6,11 +6,11 @@ The Pallet Packing process bundles the contents of your Pallet into a usable mod
 
 ![Image](Images/BuildPallet/AssetWarehouse.png)
 
-    * Selecting the Pallet in the Asset Warehouse window will show a `Pack for PC` and `Pack for Quest` button in the Pallet's Inspector.  
+* Selecting the Pallet in the Asset Warehouse window will show a `Pack for PC` and `Pack for Quest` button in the Pallet's Inspector.  
 
 ![Image](Images/BuildPallet/pack_pallet_aw_button.png)
 
-    * Alternatively, you can click the Pack Pallet button in the upper-left corner of the Asset Warehouse window to build for the current platform designated in the Unity project's settings.
+* Alternatively, you can click the Pack Pallet button in the upper-left corner of the Asset Warehouse window to build for the current platform designated in the Unity project's settings.
 
 ![Image](Images/BuildPallet/pack_pallet_inspector.png)
 
