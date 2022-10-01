@@ -55,7 +55,7 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
 [![Image](./Images/Avatar/avatar_basic_minimum_fields_noeyeoverride.png)](./Images/Avatar/avatar_basic_minimum_fields_noeyeoverride.png)
 
-5. Create an `Eye Center Override` by adding an `Empty GameObject` to the root of the Avatar prefab.  Position the "EyeCenterOverride" GameObject at the front of the model's face, between its eyes.
+5. If no Eye Bones exist, create an `Eye Center Override` by adding an `Empty GameObject` to the root of the Avatar prefab.  Position the "EyeCenterOverride" GameObject at the front of the model's face, between its eyes.
 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
 [![Image](./Images/Avatar/avatar_basic_create_eyeoverride.png)](./Images/Avatar/avatar_basic_create_eyeoverride.png)
