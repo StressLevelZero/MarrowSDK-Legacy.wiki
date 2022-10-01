@@ -2,7 +2,7 @@
 
 Avatars alter the player's appearance, size, strength and speed.
 
-Watch a step-by-step [Custom Avatar Import Guide](https://youtu.be/nH7HB7u7GtM) on YouTube or follow the written guide below.
+Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH7HB7u7GtM) or follow the written guide below.
 
 #### Avatar Requirements
 * Bonelab Avatars use the Unity Mecanim Animaiton System
