@@ -35,6 +35,9 @@ Watch a step-by-step [MarrowSDK Project Setup Guide on YouTube](https://youtu.be
    2. `https://github.com/StressLevelZero/Custom-RenderPipelineCore.git`
    3. `https://github.com/StressLevelZero/Custom-URP.git#Bonelab`
    4. `https://github.com/StressLevelZero/MarrowSDK.git`
+
+   **Be very careful when copy/pasting these URLs as any leading or trailing spaces will cause the package install to error.**
+
    5. Note that the MarrowSDK can be re-imported as needed in order to update it.
 7. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
 8. In the Validation window, click the `Fix All` button.
