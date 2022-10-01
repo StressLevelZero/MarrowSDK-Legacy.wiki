@@ -49,7 +49,7 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 
 1. Add an [Avatar](AvatarScript) script to your Avatar Prefab.  Detailed setup of the Avatar script is available [here](AvatarScript), but only a few fields are required to get an Avatar imported into Bonelab.
 2. At a minimum, add at least one element to the *Body Meshes* list and select the model's Skinned Mesh Renderer.  If the model has seperate *Head* or *Hair* meshes, add those to the appropriate list.
-3. Only the *Wrist bones* are **required** for basic Avatar functionality.  However, many models will not have specific *Wrist* bones, so use the bone that best fits (a model's *Hand* bone usually works well for the *Wrist* field).  
+3. While most of the typical Mechanim bones must be in the Rig (Head, Hands, Toes, Chest, etc.), the *Wrist bones* are the only bones needed by the Avatar Script to provide basic in-game functionality.  However, many models do not have specific *Wrist* bones, so use the bone that best fits (a model's *Hand* bone usually works well for the *Wrist* field).  
 4. Avatars that lack any of the required bones or have empty Wrist fields in the Avatar script will display a large red dot near their mesh in Scene View.  This will be common for models that do not have *Eye* bones.  A red dot will be displayed until an `Eye Center Override` is provided.
 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
