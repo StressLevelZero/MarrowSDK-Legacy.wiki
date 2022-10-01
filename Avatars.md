@@ -39,6 +39,8 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
 [![Image](./Images/Avatar/avatar_basic_normalmapfix.png)](./Images/Avatar/avatar_basic_normalmapfix.png)
 
+**Be sure that the Shader for any materials is set to** `Universal Render Pipeline/Lit (PBR Workflow)`.
+
 5. Create a GameObject out of the FBX by dragging the FBX from the Project Window into the Scene view and reset the position of the GameObject's Transform to ensure it is at the origin (0,0,0).  
 6. Turn this GameObject into its own Prefab by dragging it back into the Project Window.  If prompted between creating a Variant or an Original Prefab, select Original Prefab.
 7. Open the Prefab by selecting it in the hierarchy and then clicking Open Prefab in the Inspector. This will allow direct editing of the prefab's contents.
