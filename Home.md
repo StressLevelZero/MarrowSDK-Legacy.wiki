@@ -38,7 +38,7 @@ Watch a step-by-step [MarrowSDK Project Setup Guide on YouTube](https://youtu.be
 
    **Be very careful when copy/pasting these URLs as any leading or trailing spaces will cause the package install to error.**
 
-   5. Note that the MarrowSDK can be re-imported as needed in order to update it.
+   **Each package will have an Update button once installed that can be used to bring the package to its latest version, as needed.**
 7. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
 8. In the Validation window, click the `Fix All` button.
 
