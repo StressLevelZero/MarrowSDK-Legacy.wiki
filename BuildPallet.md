@@ -4,22 +4,22 @@ The Pallet Packing process bundles the contents of your Pallet into a usable mod
 
 * Open the Asset Warehouse window if it is not already visible using the `Stress Level Zero → Asset Warehouse` menu.
 
-![Image](Images/PackPallet/AssetWarehouse.png)
+![Image](Images/BuildPallet/AssetWarehouse.png)
 
     * Selecting the Pallet in the Asset Warehouse window will show a `Pack for PC` and `Pack for Quest` button in the Pallet's Inspector.  
 
-![Image](Images/PackPallet/pack_pallet_aw_button.png)
+![Image](Images/BuildPallet/pack_pallet_aw_button.png)
 
     * Alternatively, you can click the Pack Pallet button in the upper-left corner of the Asset Warehouse window to build for the current platform designated in the Unity project's settings.
 
-![Image](Images/PackPallet/pack_pallet_inspector.png)
+![Image](Images/BuildPallet/pack_pallet_inspector.png)
 
 # Installing Built Mods Locally to PC or Quest
 
 1. In the File Explorer window that appears, copy the folder into your Bonelab `Mods` folder.  
    * The PC default is `C:\Users\[username]\AppData\LocalLow\Stress Level Zero\BONELAB\MODS`.  
 
-![Image](Images/PackPallet/mod_filecopy.png)
+![Image](Images/BuildPallet/mod_filecopy.png)
 
    * If installing locally to Quest 2, connect the headset with a Link cable, and then from within the headset, you must `Allow Files` from the connected device when prompted.  Meta requires you to perform this Allow confirmation every time the headset is plugged in to a PC.  On the PC, navigate to:
    `This PC\Quest 2\Internal shared storage\Android\data\com.StressLevelZero.BONELAB\files\Mods` 
