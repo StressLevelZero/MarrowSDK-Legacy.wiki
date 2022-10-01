@@ -19,7 +19,8 @@ The Pallet Packing process bundles the contents of your Pallet into a usable mod
 1. In the File Explorer window that appears, copy the folder into your Bonelab `Mods` folder.  
    * The PC default is `C:\Users\[username]\AppData\LocalLow\Stress Level Zero\BONELAB\MODS`.  
 
-![Image](Images/BuildPallet/mod_filecopy.png)
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/BuildPallet/mod_filecopy.png)](./Images/BuildPallet/mod_filecopy.png)
 
    * If installing locally to Quest 2, connect the headset with a Link cable, and then from within the headset, you must `Allow Files` from the connected device when prompted.  Meta requires you to perform this Allow confirmation every time the headset is plugged in to a PC.  On the PC, navigate to:
    `This PC\Quest 2\Internal shared storage\Android\data\com.StressLevelZero.BONELAB\files\Mods` 
