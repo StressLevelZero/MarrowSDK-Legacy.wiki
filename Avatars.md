@@ -2,6 +2,8 @@
 
 Avatars alter the player's appearance, size, strength and speed.
 
+Watch a step-by-step [Custom Avatar Import Guide](https://youtu.be/nH7HB7u7GtM) on YouTube or follow the written guide below.
+
 #### Avatar Requirements
 * Bonelab Avatars use the Unity Mecanim Animaiton System
 * The Avatar must be a Humanoid and requires the following minimum Rig bone structure
@@ -10,8 +12,6 @@ Avatars alter the player's appearance, size, strength and speed.
    * Shoulder
    * Neck
    * Two Eyes **or** an Eye Center Override transform
-
-**TODO** Add link to video tutorial once published/public.
 
 ## Importing a Model
 

@@ -20,6 +20,8 @@ Requirements
 
 Project Setup
 ---
+Watch a step-by-step [MarrowSDK Project Setup Guide](https://youtu.be/BT2oMbe8-SI) on YouTube or follow the written guide below.
+
 1. Ensure [Git is installed](https://git-scm.com/downloads) before launching Unity.
 2. [Download](https://unity3d.com/get-unity/download/archive) Unity `2021.3.5f1`  The [Unity Hub](https://unity3d.com/get-unity/download) is recommended to help manage different versions of Unity and multiple projects.
 3. When installing Unity `2021.3.5f1`, be sure to include the following modules: Under Platforms, select *Android Build Support* and it's sub-items, *Android SDK & NDK Tools* and the *OpenJDK*.  Lower down the list, add *Windows Build Support (IL2CPP)*.
