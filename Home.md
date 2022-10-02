@@ -1,5 +1,5 @@
 # MarrowSDK
-Welcome to the MarrowSDK Wiki.  This is a (soon to be) public resource containing usage documentation for the MarrowSDK.
+Welcome to the MarrowSDK Wiki.  This is a public resource containing usage documentation for the MarrowSDK.
 
 ## How to create a Mod
 - [Requirements](#requirements)
