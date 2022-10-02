@@ -10,6 +10,7 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
   - [Level Crate](Levels)
 - [GameObject Workflow](GameObjectWorkflow)
 - [Pallet Packing / Mod Installation](BuildPallet)
+- [Mod Repositories](ModRepositories)
 - [SplineJoint](SplineJoint)
 - [UltEvents](UltEvents)
 
