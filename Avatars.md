@@ -7,7 +7,7 @@ Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH
 #### Avatar Requirements
 * Bonelab Avatars use the Unity Mecanim Animation System
 * The Avatar must be a Humanoid and requires the following minimum Rig bone structure
-   * Two Eyes **or** No Eyes and an Eye Center Override transform
+   * Two Eyes **or** No Eyes and an `Eye Center Override` transform
    * All other bones are **required** as shown below
 
 ![Image](./Images/Avatar/optional_bones_body.png) ![Image](./Images/Avatar/optional_bones_head.png) ![Image](./Images/Avatar/optional_bones_hand.png)
@@ -68,6 +68,7 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 
 2. Click `Edit Body` and adjust the gizmos by clicking and dragging the dots until they roughly line up with the countours of the avatar's mesh.  Getting these gizmos to closely fit the model will avoid visual clipping issues in-game.
 3. Click `Edit Soft Body` to adjust the handles used for the preview soft-body system for breasts.  This system will eventually include the abdomen, groin, upper/lower back and butt.
+4. Adjust the `Eye Offset` as needed to bring the green dot forward enough so that it does not clip inside the head geometry.  This indicator acts like the player's "camera"/viewpoint.
 
 ![Image](./Images/Avatar/avatar_ideal_gizmos.png)
 
