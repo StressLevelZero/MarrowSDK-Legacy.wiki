@@ -6,9 +6,10 @@ Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH
 
 #### Avatar Requirements
 * Bonelab Avatars use the Unity Mecanim Animation System
-* The Avatar must be a Humanoid and requires the following minimum Rig bone structure
+* The Avatar must be a Humanoid and requires the following Rig bone structure:
    * Two Eyes **or** No Eyes and an `Eye Center Override` transform
-   * All other bones are **required** as shown below
+   * Bones shown with blue dots are *optional*
+   * All other bones are **required** even if they are listed as optional in Unity
 
 ![Image](./Images/Avatar/optional_bones_body.png) ![Image](./Images/Avatar/optional_bones_head.png) ![Image](./Images/Avatar/optional_bones_hand.png)
 
