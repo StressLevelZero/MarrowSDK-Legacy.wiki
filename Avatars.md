@@ -90,7 +90,7 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 Alternatively, you can add `Audio Variance Data` objects from the `Assets` -> `Create` -> `MarrowSDK` -> `Audio Variance Data` menu.
 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
-[![Image](./Images/Avatar/audiovariancedata_menu_rightclick.png)](./Images/Avatar/audiovariancedata_menu.png)
+[![Image](./Images/Avatar/audiovariancedata_menu.png)](./Images/Avatar/audiovariancedata_menu.png)
 
 5. Add a separate `Audio Variance Data` object for each type of sound event, as shown below:
 
