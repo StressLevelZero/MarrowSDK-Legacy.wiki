@@ -1,5 +1,8 @@
 # ![Icon](Images/crate-level.png) Level Crate
 
+## Best Practices for Level Creation by SLZ Level Designer HappyGoCrazee
+https://mod.io/g/bonelab/r/best-practices-for-level-creation
+
 ### A Level Creation Primer
 
 Bonelab levels are a Unity Scene that contains the geometry, textures, lighting, reflection probes, light probes, triggers, events and other information like Spawnables Crate Placers.  Each level must contain at least one *Player Spawner*.
