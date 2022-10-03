@@ -2,7 +2,7 @@
 
 Avatars alter the player's appearance, size, strength and speed.
 
-Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH7HB7u7GtM) or follow the written guide below.
+Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH7HB7u7GtM) that covers the basics or follow the written guide below that goes into greater depth.
 
 #### Avatar Requirements
 * Bonelab Avatars use the Unity Mecanim Animation System
@@ -107,7 +107,7 @@ Alternatively, you can add `Audio Variance Data` objects from the `Assets` -> `C
 # Be sure to Apply any Prefab overrides before packing your Pallet!
 **Changes that override the Prefab are only relevant to the GameObject in the hierarchy and will *not* be reflected in the Prefab referenced by the Avatar Crate!**
 
-![Image](./Images/Avatar/avatarscript_customaudio.png)
+![Image](./Images/Avatar/apply_prefab_overrides.png)
 
 1. Select the Pallet in the Asset Warehouse (Stress Level Zero -> Void Tools -> Asset Warehouse if the AW is not visible).
 2. Click `Add Crate` in the Pallet's Inspector.
