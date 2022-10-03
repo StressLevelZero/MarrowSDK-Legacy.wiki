@@ -84,13 +84,11 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 3. Copy in sound file formats recognized by Unity into the Project window, which include `.wav, .ogg, .mp3` files.  If you have several files, you may want to place them into a subfolder of your Avatar's FBX and prefab files to stay organized.  
 4. Right-click an empty area of the Project window within the folder that contains the sound clips and select `Create` -> `MarrowSDK` -> `Audio Variance Data`.  This will create an `AudioVarianceData` object with an *Audio Clips* list.  
 
-<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
-[![Image](./Images/Avatar/audiovariancedata_menu_rightclick.png)](./Images/Avatar/audiovariancedata_menu_rightclick.png)
+![Image](./Images/Avatar/audiovariancedata_menu_rightclick.png)
 
 Alternatively, you can add `Audio Variance Data` objects from the `Assets` -> `Create` -> `MarrowSDK` -> `Audio Variance Data` menu.
 
-<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
-[![Image](./Images/Avatar/audiovariancedata_menu.png)](./Images/Avatar/audiovariancedata_menu.png)
+![Image](./Images/Avatar/audiovariancedata_menu.png)
 
 5. Add a separate `Audio Variance Data` object for each type of sound event, as shown below:
 
