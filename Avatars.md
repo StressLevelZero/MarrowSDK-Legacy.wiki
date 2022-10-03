@@ -73,7 +73,43 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 
 ![Image](./Images/Avatar/avatar_ideal_gizmos.png)
 
+## Adding Custom Sounds
+
+1. Expand the **Sound Effects** section of the Avatar script
+
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/audiovariancedata_avscript.png)](./Images/Avatar/audiovariancedata_avscript.png)
+
+2. Navigate to the folder of your Avatar in the Project Window.  
+3. Copy in sound file formats recognized by Unity into the Project window, which include `.wav, .ogg, .mp3` files.  If you have several files, you may want to place them into a subfolder of your Avatar's FBX and prefab files to stay organized.  
+4. Right-click an empty area of the Project window within the folder that contains the sound clips and select `Create` -> `MarrowSDK` -> `Audio Variance Data`.  This will create an `AudioVarianceData` object with an *Audio Clips* list.  
+
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/audiovariancedata_menu_rightclick.png)](./Images/Avatar/audiovariancedata_menu_rightclick.png)
+
+Alternatively, you can add `Audio Variance Data` objects from the `Assets` -> `Create` -> `MarrowSDK` -> `Audio Variance Data` menu.
+
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/audiovariancedata_menu_rightclick.png)](./Images/Avatar/audiovariancedata_menu.png)
+
+5. Add a separate `Audio Variance Data` object for each type of sound event, as shown below:
+
+![Image](./Images/Avatar/audiovariancedata_projectwindow.png)
+
+5. For each `Audio Variance Data` object, add element(s) to the *Audio Clips* list and drag in the desired sound clips (.wav, .ogg, .mp3, etc.).  Adding more than one element to the list will add variants to the sounds that weil be randomly played whenever the sound event is triggered.  For example, having multiple pain or footstep sounds is highly recommended so that the same exact sound is not played every single step or every time the player is injurged.
+
+![Image](./Images/Avatar/audiovariancedata_element.png) ![Image](./Images/Avatar/audiovariancedata_multielement.png) 
+
+6. Place the `Audio Variance Data` objects into the appropriate **Sound Effects** field of the Avatar script.
+
+![Image](./Images/Avatar/avatarscript_customaudio.png)
+
 ## Creating an Avatar Crate for use in a Mod
+
+# Be sure to Apply any Prefab overrides before packing your Pallet!
+**Changes that override the Prefab are only relevant to the GameObject in the hierarchy and will *not* be reflected in the Prefab referenced by the Avatar Crate!**
+
+![Image](./Images/Avatar/avatarscript_customaudio.png)
 
 1. Select the Pallet in the Asset Warehouse (Stress Level Zero -> Void Tools -> Asset Warehouse if the AW is not visible).
 2. Click `Add Crate` in the Pallet's Inspector.
