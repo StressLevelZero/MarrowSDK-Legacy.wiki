@@ -94,7 +94,7 @@ Alternatively, you can add `Audio Variance Data` objects from the `Assets` -> `C
 
 ![Image](./Images/Avatar/audiovariancedata_projectwindow.png)
 
-5. For each `Audio Variance Data` object, add element(s) to the *Audio Clips* list and drag in the desired sound clips (.wav, .ogg, .mp3, etc.).  Adding more than one element to the list will add variants to the sounds that weil be randomly played whenever the sound event is triggered.  For example, having multiple pain or footstep sounds is highly recommended so that the same exact sound is not played every single step or every time the player is injurged.
+5. For each `Audio Variance Data` object, add element(s) to the *Audio Clips* list and drag in the desired sound clips (.wav, .ogg, .mp3, etc.).  Adding more than one element to the list will add variants to the sounds that weil be randomly played whenever the sound event is triggered.  For example, having multiple pain or footstep sounds is highly recommended so that the same exact sound is not played every single step or every time the player is injured.
 
 ![Image](./Images/Avatar/audiovariancedata_element.png) ![Image](./Images/Avatar/audiovariancedata_multielement.png) 
 
