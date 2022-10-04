@@ -45,10 +45,10 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 6. Turn this GameObject into its own Prefab by dragging it back into the Project Window.  If prompted between creating a Variant or an Original Prefab, select Original Prefab.
 7. Open the Prefab by selecting it in the hierarchy and then clicking Open Prefab in the Inspector. This will allow direct editing of the prefab's contents.
 
-### If you do not edit the Prefab directly and prefer to make changes to the GameObject, be sure to Apply any Prefab overrides as you work.
-**Changes to the GameObject in the hierarchy do *not* get automatically applied to the Prefab that will be referenced by the Avatar Crate!**  
+### Always Apply Prefab Overrides 
+**If you do not edit the Prefab directly and prefer to make changes to the GameObject, be sure to Apply any Prefab overrides as you work.  Changes to the GameObject in the hierarchy do *not* get automatically applied to the Prefab that will be referenced by the Avatar Crate!**  
 
-Put another way, you do not need the Avatar in the Scene... only the object in the Project window is used by the Avatar Crate, so be sure any Override changes made in the hierarchy have been Applied to the Prefab before you delete the GameObject from the scene to avoid loss of work.
+Put another way, you do not need the Avatar in the Scene... only the object in the Project window is used by the Avatar Crate, so be sure any Override changes made in the hierarchy have been Applied to the Prefab before you Pack your Pallet or delete the GameObject from the scene to avoid loss of work.
 
 ![Image](./Images/Avatar/apply_prefab_overrides.png)
 
