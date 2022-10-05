@@ -4,15 +4,15 @@ Avatars alter the player's appearance, size, strength and speed.
 
 Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH7HB7u7GtM) that covers the basics or follow the written guide below that goes into greater depth.
 
-[Avatar Requirements](#avatar-requirements)
-[Preparing A Model for Import](#)
-[Importing A Model](#importing-a-model)
-[Turning the FBX into a Prefab](#turning-the-fbx-into-a-prefab)
-[Always Apply Prefab Overrides](#always-apply-prefab-overrides)
-[Completing the Avatar Script](#completing-the-avatar-script)
-[Fine-Tuning the Avatar](#fine-tuning-the-avatar)
-[Adding Custom Sounds](#adding-custom-sounds)
-[Creating an Avatar Crate for use in a Mod](#creating-an-avatar-crate-for-use-in-a-mod)
+- [Avatar Requirements](#avatar-requirements)
+- [Preparing A Model for Import](#)
+- [Importing A Model](#importing-a-model)
+- [Turning the FBX into a Prefab](#turning-the-fbx-into-a-prefab)
+- [Always Apply Prefab Overrides](#always-apply-prefab-overrides)
+- [Completing the Avatar Script](#completing-the-avatar-script)
+- [Fine-Tuning the Avatar](#fine-tuning-the-avatar)
+- [Adding Custom Sounds](#adding-custom-sounds)
+- [Creating an Avatar Crate for use in a Mod](#creating-an-avatar-crate-for-use-in-a-mod)
 
 
 #### Avatar Requirements
