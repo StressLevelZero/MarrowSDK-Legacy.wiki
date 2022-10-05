@@ -35,13 +35,15 @@ Watch a step-by-step [MarrowSDK Project Setup Guide on YouTube](https://youtu.be
 5. **If building for Quest 2**, select `File → Build Settings → Android → Switch Platform`
 6. Import the three required Packages using the Package Manager.  If this is the first time using Unity's `Add package from git URL...` feature, the Windows firewall may prompt to allow Git.
    1. Window → Package Manager.  In the upper-left corner, Select `+` → `Add package from git URL...` for each of the following links:
-    https://github.com/StressLevelZero/Custom-RenderPipelineCore.git
-    https://github.com/StressLevelZero/Custom-URP.git#Bonelab
-    https://github.com/StressLevelZero/MarrowSDK.git
+    https://github.com/StressLevelZero/Custom-RenderPipelineCore.git  
+    https://github.com/StressLevelZero/Custom-URP.git#Bonelab  
+    https://github.com/StressLevelZero/MarrowSDK.git  
 
-   **Be very careful when copy/pasting these URLs as any leading or trailing spaces will cause the package install to error.**
+   **It is suggseted to right-click and copy each link to avoid mistakenly including any leading/trailing spaces.**
+   **If you do select, copy and paste the links, be very careful to avoid selecing any leading or trailing spaces as the package install will error.**
 
-   **Each package will have an Update button once installed that can be used to bring the package to its latest version, as needed.**
+   **Each package will have an Update button once installed that can be used to bring the package to its latest version, as needed.  If the Update button is not visible, re-adding the package from the git URL will act as an upgrade.**  
+
 7. Once installed, select `Stress Level Zero → Void Tools → Validate Project Settings`  
 8. In the Validation window, click the `Fix All` button.
 
