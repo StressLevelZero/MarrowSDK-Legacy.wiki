@@ -4,6 +4,17 @@ Avatars alter the player's appearance, size, strength and speed.
 
 Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH7HB7u7GtM) that covers the basics or follow the written guide below that goes into greater depth.
 
+[Avatar Requirements](#avatar-requirements)
+[Preparing A Model for Import](#)
+[Importing A Model](#importing-a-model)
+[Turning the FBX into a Prefab](#turning-the-fbx-into-a-prefab)
+[Always Apply Prefab Overrides](#always-apply-prefab-overrides)
+[Completing the Avatar Script](#completing-the-avatar-script)
+[Fine-Tuning the Avatar](#fine-tuning-the-avatar)
+[Adding Custom Sounds](#adding-custom-sounds)
+[Creating an Avatar Crate for use in a Mod](#creating-an-avatar-crate-for-use-in-a-mod)
+
+
 #### Avatar Requirements
 * Bonelab Avatars use the Unity Mecanim Animation System
 * The Avatar must be a Humanoid and requires the following Rig bone structure:
@@ -13,12 +24,50 @@ Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH
 
 ![Image](./Images/Avatar/optional_bones_body.png) ![Image](./Images/Avatar/optional_bones_head.png) ![Image](./Images/Avatar/optional_bones_hand.png)
 
+## Preparing a Model for Import
+
+1. Before importing the desired model into Unity, you will want to open it in Blender, Maya or similar 3D application to verify that the rig is complete and is properly weight-painted.  To check this, enter Pose Mode and make sure the mesh and rig move as expected as you manipulate the model's pose.  If not, adjust the rig as necessary.  Doing so is beyond the scope of this guide, but plenty of rigging and weight painting tutorials exist for deeper guidance.  Be on the lookout for bones that have odd scaling or rotations.
+
+2. Try to do any required scaling of the rig and model within the 3D application so that the scale of the Avatar and all of its sub-items (meshes and bones) can be left at a (1,1,1) scale in Unity.  While Unity can handle small scale changes to the Prefab root that alter the original FBX scale, large changes can cause unexpected behavior.  
+
+It is recommended to export the rigged model using the FBX format as the Autodesk Filmbox format is readily handled by Unity and contains animation and model geometry data.
+
+3. When exporting a FBX file from Blender to import into Unity, use the following settings:
+* Apply Scaling: `FBX All`
+* Uncheck `Add Leaf Bones`
+
+![Image](./Images/Avatar/blender_export_noleafs.png)
+
 ## Importing a Model
 
-1. Import the desired avatar into the Unity project.  This is typically a .fbx file. (The Autodesk Filmbox format is readily exported by Unity, Blender, ZBrush, etc. and contains animation and model geometry data.)   It is recommended to place each avatar .fbx into its own folder as a later step will extract its textures and add extra files and folders alongside the .fbx file.
-2. Select the FBX from the Project window.  In the `Rig` tab in the Inspector, set the *Animation Type* from Generic to **Humanoid** and ensure the Avatar Definition is set to `Create From This Model`, then click Apply.
+1. Import the desired avatar into the Unity project.  This is typically a .fbx file that has ideally been exported using the [Preparing a Model](#preparing-a-model-for-import) steps listed above.    
 
-![Image](./Images/Avatar/avatar_basic_fbx_select.png)
+It is recommended to place each avatar .fbx into its own folder as a later step will extract its textures and add extra files and folders alongside the .fbx file.  
+
+2. Select the FBX from the Project window.  
+
+### The Model Tab
+
+* Scale Factor: Leave Scaling alone unless there is a specific, understood need to change it 
+* Enable checkboxes for `Convert Units`, `Blend Shapes`, `Weld Vertices`, `Legacy Blend Shape Normals` and diasble all others.  If the model becomes an odd size (compare with a standard Unity 1m cube), uncheck Convert Units to see if the model is a proper size.
+
+![Image](./Images/Avatar/unity_import_model_tab.png)
+
+### The Animation Tab
+
+* Adjust the Animation tab to the following options:
+
+![Image](./Images/Avatar/unity_import_anim_tab.png)
+
+### The Rig Tab
+
+1. In the `Rig` tab in the Inspector
+* Set *Animation Type* from Generic to **Humanoid** 
+* Ensure Avatar Definition is `Create From This Model`
+* Skin Weights: `Standard 4 Bones`
+* Keep the `Strip Bones` checkbox enabled ( except in rare cases)
+
+![Image](./Images/Avatar/unity_import_rig_tab.png)
 
 If Unity is unable to automatically map the bones, click the `Configure` button on the `Rig` tab and manually map the bones to their appropriate fields.
 
@@ -30,20 +79,38 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 
 ![Image](./Images/Avatar/avatar_strong_body.png) ![Image](./Images/Avatar/avatar_strong_eyebones.png) ![Image](./Images/Avatar/avatar_strong_lefthand.png)
 
-3. If no materials are visible on the Avatar, click the `Materials` tab in the Inspector and choose *Use External Materials (Legacy)* from the `Location` dropdown menu.  This will automatically extract textures and materials into the folder with the .fbx and assign them to the model.  This step can also be done manually, if desired.
+### The Materials Tab
+
+3. Click the `Materials` tab in the Inspector.
+
+4. If no materials are visible on the Avatar but they are embedded within the FBX, temporarily choose *Use External Materials (Legacy)* from the `Location` dropdown menu.  This will automatically extract textures and materials into the folder with the .fbx and assign them to the model.  
 
 ![Image](./Images/Avatar/avatar_basic_external_mats.png)
 
-4. When choosing the *Use External Materials (Legacy)* option, Unity may prompt about the need to fix the model's NormalMap.  Click Fix Now.
+5a. When choosing the *Use External Materials (Legacy)* option, Unity may prompt about the need to fix the model's NormalMap.  Click Fix Now.
 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
 [![Image](./Images/Avatar/avatar_basic_normalmapfix.png)](./Images/Avatar/avatar_basic_normalmapfix.png)
 
 **Be sure that the Shader for any materials is set to** `Universal Render Pipeline/Lit (PBR Workflow)`.
 
-5. Create a GameObject out of the FBX by dragging the FBX from the Project Window into the Scene view and reset the position of the GameObject's Transform to ensure it is at the origin (0,0,0).  
-6. Turn this GameObject into its own Prefab by dragging it back into the Project Window.  If prompted between creating a Variant or an Original Prefab, select Original Prefab.
-7. Open the Prefab by selecting it in the hierarchy and then clicking Open Prefab in the Inspector. This will allow direct editing of the prefab's contents.
+5b. If no materials are visible on the Avatar but the textures are available externally and are broken up per mesh, copy them into a Textures subfolder of the FBX file's location.
+* Create a new Material in unity for each texture/mesh and apply the Diffuse texture into the Base Map slot of the Material, Normal map into the Normal Map slot, etc.
+
+6. Recommended: Change the `Material Creation Mode` to *None*.  
+
+![Image](./Images/Avatar/unity_import_materials_tab.png)
+
+* This step may seem extreme and tedious, but using the textures embedded in the FBX as-is can bloat the avatar build size with unneeded shader variants and can create dependency references in the FBX prefab that may drag unused textures into the bundle.
+
+7. Manually (re)apply the materials to each mesh of the model by dragging and dropping them onto the appropriate mesh in the Scene view or into the Materials section of the Inspector.
+8. Delete all unused textures and materials.
+
+## Turning the FBX into a Prefab
+
+1. Create a GameObject out of the FBX by dragging the FBX from the Project Window into the Scene view and reset the position of the GameObject's Transform to ensure it is at the origin (0,0,0).  
+2. Turn this GameObject into its own Prefab by dragging it back into the Project Window.  If prompted between creating a Variant or an Original Prefab, select Original Prefab.
+3. Open the Prefab by selecting it in the hierarchy and then clicking Open Prefab in the Inspector. This will allow direct editing of the prefab's contents.
 
 # Always Apply Prefab Overrides 
 **If you do not edit the Prefab directly and prefer to make changes to the GameObject, be sure to Apply any Prefab overrides as you work.  Changes to the GameObject in the hierarchy do *not* get automatically applied to the Prefab that will be referenced by the Avatar Crate!**  

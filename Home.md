@@ -5,9 +5,9 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
 - [Requirements](#requirements)
 - [Project Setup](#project-setup)
 - [Creating a Pallet / Crates](PalletsAndCrates)
-  - [Spawnable Crate](Spawnables)
-  - [Avatar Crate](Avatars)
-  - [Level Crate](Levels)
+  - [Spawnable Crate](Spawnables) - Spawn vanilla Bonelab items with the Bonelab Spawnable Pallet, spawn custom items into custom levels
+  - [Avatar Crate](Avatars) - Create and play as a custom avatar
+  - [Level Crate](Levels) - Design a custom Boneworks level
 - [GameObject Workflow](GameObjectWorkflow)
 - [Pallet Packing / Mod Installation](BuildPallet)
 - [Mod Repositories](ModRepositories)
@@ -35,9 +35,9 @@ Watch a step-by-step [MarrowSDK Project Setup Guide on YouTube](https://youtu.be
 5. **If building for Quest 2**, select `File → Build Settings → Android → Switch Platform`
 6. Import the three required Packages using the Package Manager.  If this is the first time using Unity's `Add package from git URL...` feature, the Windows firewall may prompt to allow Git.
    1. Window → Package Manager.  In the upper-left corner, Select `+` → `Add package from git URL...` for each of the following links:
-   2. `https://github.com/StressLevelZero/Custom-RenderPipelineCore.git`
-   3. `https://github.com/StressLevelZero/Custom-URP.git#Bonelab`
-   4. `https://github.com/StressLevelZero/MarrowSDK.git`
+    https://github.com/StressLevelZero/Custom-RenderPipelineCore.git
+    https://github.com/StressLevelZero/Custom-URP.git#Bonelab
+    https://github.com/StressLevelZero/MarrowSDK.git
 
    **Be very careful when copy/pasting these URLs as any leading or trailing spaces will cause the package install to error.**
 
