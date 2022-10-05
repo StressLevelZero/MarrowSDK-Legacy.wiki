@@ -106,6 +106,8 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 7. Manually (re)apply the materials to each mesh of the model by dragging and dropping them onto the appropriate mesh in the Scene view or into the Materials section of the Inspector.
 8. Delete all unused textures and materials.
 
+9. If the model being imported came from VRChat, VRoid, SFM or other similar source, double-check and remove any scripts that might exist in the FBX's hierarchy as they are likely to cause compatibility issues or errors.  
+
 ## Turning the FBX into a Prefab
 
 1. Create a GameObject out of the FBX by dragging the FBX from the Project Window into the Scene view and reset the position of the GameObject's Transform to ensure it is at the origin (0,0,0).  
