@@ -101,7 +101,7 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 
 ![Image](./Images/Avatar/unity_import_materials_tab.png)
 
-* This step may seem extreme and tedious, but using the textures embedded in the FBX as-is can bloat the avatar build size with unneeded shader variants and can create dependency references in the FBX prefab that may drag unused textures into the bundle.
+* This step may seem extreme and tedious, but using the textures embedded or in the FBX or mapped to it by Unity *as-is* can bloat the avatar build size with unneeded shader variants and can create dependency references in the FBX prefab that may drag unused textures into the bundle.
 
 7. Manually (re)apply the materials to each mesh of the model by dragging and dropping them onto the appropriate mesh in the Scene view or into the Materials section of the Inspector.
 8. Delete all unused textures and materials.
