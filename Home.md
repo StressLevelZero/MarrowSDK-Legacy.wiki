@@ -34,7 +34,7 @@ Watch a step-by-step [MarrowSDK Project Setup Guide on YouTube](https://youtu.be
 4. Create a new `3D (URP)` project for your mod.  
 5. **If building for Quest 2**, select `File → Build Settings → Android → Switch Platform`
 6. Import the three required Packages using the Package Manager.  If this is the first time using Unity's `Add package from git URL...` feature, the Windows firewall may prompt to allow Git.
-   1. Window → Package Manager.  In the upper-left corner, Select `+` → `Add package from git URL...` for each of the following links:
+   1. Window → Package Manager.  In the upper-left corner, Select `+` → `Add package from git URL...` for each of the following links:  
     https://github.com/StressLevelZero/Custom-RenderPipelineCore.git  
     https://github.com/StressLevelZero/Custom-URP.git#Bonelab  
     https://github.com/StressLevelZero/MarrowSDK.git  
