@@ -36,7 +36,7 @@ It is recommended to export the rigged model using the FBX format as the Autodes
 * Apply Scaling: `FBX All`
 * Uncheck `Add Leaf Bones`
 
-![Image](./Images/Avatar/blender_export_noleafs.png)
+![Image](./Images/Avatar/blender_export_noleafs2.png)
 
 ## Importing a Model
 
