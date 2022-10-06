@@ -36,7 +36,7 @@ It is recommended to export the rigged model using the FBX format as the Autodes
 * Apply Scaling: `FBX All`
 * Uncheck `Add Leaf Bones`
 
-![Image](./Images/Avatar/blender_export_noleafs2.png)
+![Image](./Images/Avatar/blender_export_noleafs.png)
 
 ## Importing a Model
 
@@ -111,7 +111,7 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 ## Turning the FBX into a Prefab
 
 1. Create a GameObject out of the FBX by dragging the FBX from the Project Window into the Scene view and reset the position of the GameObject's Transform to ensure it is at the origin (0,0,0).  
-2. Turn this GameObject into its own Prefab by dragging it back into the Project Window.  If prompted between creating a Variant or an Original Prefab, select Original Prefab.
+2. Turn this GameObject into its own Prefab by dragging it back into the Project Window.  If prompted between creating a Variant or an Original Prefab, select *Prefab Variant*.
 3. Open the Prefab by selecting it in the hierarchy and then clicking Open Prefab in the Inspector. This will allow direct editing of the prefab's contents.
 
 # Always Apply Prefab Overrides 
