@@ -5,9 +5,9 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
 - [Requirements](#requirements)
 - [Project Setup](#project-setup)
 - [Creating a Pallet / Crates](PalletsAndCrates)
-  - [Spawnable Crate](Spawnables) - Spawn vanilla Bonelab items with the Bonelab Spawnable Pallet, spawn custom items into custom levels
+  - [Spawnable Crate](Spawnables) - Spawn vanilla Bonelab items with the Bonelab Spawnable Pallet, spawn custom items into levels
   - [Avatar Crate](Avatars) - Create and play as a custom avatar
-  - [Level Crate](Levels) - Design a custom Boneworks level
+  - [Level Crate](Levels) - Design a custom Bonelab level
 - [GameObject Workflow](GameObjectWorkflow)
 - [Pallet Packing / Mod Installation](BuildPallet)
 - [Mod Repositories](ModRepositories)
