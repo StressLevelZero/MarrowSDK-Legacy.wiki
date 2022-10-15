@@ -3,6 +3,14 @@
 ## Best Practices for Level Creation by SLZ Level Designer HappyGoCrazee
 https://mod.io/g/bonelab/r/best-practices-for-level-creation
 
+## Level Tutorial Video Series
+- Workflow Recommendations - https://www.youtube.com/watch?v=KDCtmDReKd4
+- Blender Geometry and Colliders - https://www.youtube.com/watch?v=NkLFEwJbedA
+
+# Totally new to level building?  Start here:
+- Blender Primer - https://www.youtube.com/watch?v=DIz6pxvKsQ8 (The 3D software route)
+- ProBuilder Primer - https://www.youtube.com/watch?v=7RRTnimMZqU (Build geo directly in Unity)
+
 ### A Level Creation Primer
 
 Bonelab levels are a Unity Scene that contains the geometry, textures, lighting, reflection probes, light probes, triggers, events and other information like Spawnables Crate Placers.  Each level must contain at least one *Player Marker*.
