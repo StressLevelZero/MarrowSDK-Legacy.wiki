@@ -7,7 +7,7 @@ https://mod.io/g/bonelab/r/best-practices-for-level-creation
 - Workflow Recommendations - https://www.youtube.com/watch?v=KDCtmDReKd4
 - Blender Geometry and Colliders - https://www.youtube.com/watch?v=NkLFEwJbedA
 
-# Totally new to level building?  Start here:
+### Totally new to level building?  Start here:
 - Blender Primer - https://www.youtube.com/watch?v=DIz6pxvKsQ8 (The 3D software route)
 - ProBuilder Primer - https://www.youtube.com/watch?v=7RRTnimMZqU (Build geo directly in Unity)
 
