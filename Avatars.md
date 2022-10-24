@@ -36,8 +36,13 @@ This has been one of the most common Avatar import problems.  Troubleshooting th
 Examine the Local Bone Rotations of all hand and finger bones:
    1. Open Blender and import the FBX. 
    2. Switch to either the `Layout` or `Modeling` Tab, then use the pull-down to enter `Pose Mode`.
+
+   ![Image](./Images/Avatar/avatar_pose_mode.png)
+
    3. Select the Armature in the Collection
    4. Click the `Object Data Properties` tab on the right and then Enable the `Axes` checkbox and ensure the `Display As` drop-down is set to *Octahedral*.  This will overlay the Axis rose for each bone, allowing you to view its local rotation.  
+
+   ![Image](./Images/Avatar/blender_object_data_properties.png)
 
 The axes of hands and fingers *must be consistent* with the arm bones, like so:
    1. Ensure the model is in a T-pose.  
