@@ -28,7 +28,34 @@ Watch a step-by-step [Custom Avatar Import Guide on YouTube](https://youtu.be/nH
 
 1. Before importing the desired model into Unity, you will want to open it in Blender, Maya or similar 3D application to verify that the rig is complete and is properly weight-painted.  To check this, enter Pose Mode and make sure the mesh and rig move as expected as you manipulate the model's pose.  If not, adjust the rig as necessary.  Doing so is beyond the scope of this guide, but plenty of rigging and weight painting tutorials exist for deeper guidance.  Be on the lookout for bones that have odd scaling or rotations.
 
-2. Try to do any required scaling of the rig and model within the 3D application so that the scale of the Avatar and all of its sub-items (meshes and bones) can be left at a (1,1,1) scale in Unity.  While Unity can handle small scale changes to the Prefab root that alter the original FBX scale, large changes can cause unexpected behavior.  
+### Troubleshooting Tip
+**Help!  My Avatar's Fingers Look Like They Were Run Through A Meat Grinder In-Game But Look Fine In Blender/Unity!!**
+
+This has been one of the most common Avatar import problems.  Troubleshooting this issue prior to the FBX Export step is recommended as changes to the rig must be made in 3D software like Blender.  These steps cannot be taken in Unity.
+
+Examine the Local Bone Rotations of all hand and finger bones:
+   1. Open Blender and import the FBX. 
+   2. Switch to either the `Layout` or `Modeling` Tab, then use the pull-down to enter `Pose Mode`.
+   3. Select the Armature in the Collection
+   4. Click the `Object Data Properties` tab on the right and then Enable the `Axes` checkbox and ensure the `Display As` drop-down is set to *Octahedral*.  This will overlay the Axis rose for each bone, allowing you to view its local rotation.  
+
+The axes of hands and fingers *must be consistent* with the arm bones, like so:
+   1. Ensure the model is in a T-pose.  
+   2. If your model does not automatically enter a T-Pose when entering `Pose Mode` in Blender, the Armature will need to be reworked manually or using various automatic T-Pose tools. 
+   3. *A-Pose models will likely encounter problems.*  The default Pose in Blender should show bones within 45 degrees of a proper T-Pose.  Limbs that are rotated more than 45 degrees from being perpendicular with the body may appear *sideways* in-game.
+   4. Adjust finger bones so that they are consistently similar to the arms and hands.  The slight exception to this is the thumb, which will be flexed out and slightly rotated away from the rest of the fingers.  However, the overall axis orientation should still conform with the rest of the finger bones.  If the arm has +Z pointing downward, the fingers and thumb should have +Z pointing downward.  If +Y is pointing from the shoulder toward the fingers in the arm bone, the hand and fingers should also have Y+ pointing toward the finger tips.  Regardless of your 3D software's or model's axis convention, consistency is the key.  
+
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/avatar_bone_rotation_consistency_front.png)](./Images/Avatar/avatar_bone_rotation_consistency_front.png)
+
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/avatar_bone_rotation_consistency_lf.png)](./Images/Avatar/avatar_bone_rotation_consistency_lf.png)
+
+<sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
+[![Image](./Images/Avatar/avatar_bone_rotation_consistency_rt.png)](./Images/Avatar/avatar_bone_rotation_consistency_rt.png)
+
+
+2. Try to do any required scaling of the rig and model within the 3D application so that the scale of the Avatar and all of its sub-items (meshes and bones) can be left at a (1,1,1) scale in Unity.  While Unity can handle *small* scale changes (**only to the Prefab root!**) that alter the original FBX scale, large changes can cause unexpected behavior.  
 
 It is recommended to export the rigged model using the FBX format as the Autodesk Filmbox format is readily handled by Unity and contains animation and model geometry data.
 
@@ -92,7 +119,11 @@ If Unity is unable to automatically map the bones, click the `Configure` button 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
 [![Image](./Images/Avatar/avatar_basic_normalmapfix.png)](./Images/Avatar/avatar_basic_normalmapfix.png)
 
+### Troubleshooting Tip
+A common issue when importing an Avatar is the use of custom shaders that are incompatible with the Universal Render Pipeline.  This often leads to an Avatar that shows up above the Body Mall as a small preview but is invisible or does not seem to activate in-game.
+
 **Be sure that the Shader for any materials is set to** `Universal Render Pipeline/Lit (PBR Workflow)`.
+
 
 5b. If no materials are visible on the Avatar but the textures are available externally and are broken up per mesh, copy them into a Textures subfolder of the FBX file's location.
 * Create a new Material in unity for each texture/mesh and apply the Diffuse texture into the Base Map slot of the Material, Normal map into the Normal Map slot, etc.
