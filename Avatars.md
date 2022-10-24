@@ -49,6 +49,7 @@ The axes of hands and fingers *must be consistent* with the arm bones, like so:
    2. If your model does not automatically enter a T-Pose when entering `Pose Mode` in Blender, the Armature will need to be reworked manually or using various automatic T-Pose tools. 
    3. *A-Pose models will likely encounter problems.*  The default Pose in Blender should show bones within 45 degrees of a proper T-Pose.  Limbs that are rotated more than 45 degrees from being perpendicular with the body may appear *sideways* in-game.
    4. Adjust finger bones so that they are consistently similar to the arms and hands.  The slight exception to this is the thumb, which will be flexed out and slightly rotated away from the rest of the fingers.  However, the overall axis orientation should still conform with the rest of the finger bones.  If the arm has +Z pointing downward, the fingers and thumb should have +Z pointing downward.  If +Y is pointing from the shoulder toward the fingers in the arm bone, the hand and fingers should also have Y+ pointing toward the finger tips.  Regardless of your 3D software's or model's axis convention, consistency is the key.  
+   5. Hand poses mimic human-ish hand proprotions, so if the rigging of a model's hand vastly differs from relative human hand proportions, visual oddities can occur.  Issues are likely to arise with extremely long (E. Scissorhands) or short fingers (Symbrachydactyly) relative to the model's hand proportions.  
 
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
 [![Image](./Images/Avatar/avatar_bone_rotation_consistency_front.png)](./Images/Avatar/avatar_bone_rotation_consistency_front.png)
@@ -59,6 +60,8 @@ The axes of hands and fingers *must be consistent* with the arm bones, like so:
 <sub>(Click image to see its full-size version, use the browser Back button to return)</sub>
 [![Image](./Images/Avatar/avatar_bone_rotation_consistency_rt.png)](./Images/Avatar/avatar_bone_rotation_consistency_rt.png)
 
+
+Many models from external sources will include tons of extra bones well beyond the Mechanim requirements.  If the rigging in Blender or in Unity does not look similar to the above images (extra bones between the hand and thumb, multiple rats-nest-like connections between the wrist/hand and fingers, etc.), it is probably a good idea to re-rig the hand or even the entire model.  Thankfully, tools likle Blender's Rigify or Mixamo's auto-rigging work well for this.
 
 2. Try to do any required scaling of the rig and model within the 3D application so that the scale of the Avatar and all of its sub-items (meshes and bones) can be left at a (1,1,1) scale in Unity.  While Unity can handle *small* scale changes (**only to the Prefab root!**) that alter the original FBX scale, large changes can cause unexpected behavior.  
 
