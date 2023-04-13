@@ -39,8 +39,8 @@ Watch a step-by-step [MarrowSDK Project Setup Guide on YouTube](https://youtu.be
     https://github.com/StressLevelZero/Custom-URP.git#Bonelab  
     https://github.com/StressLevelZero/MarrowSDK.git  
 
-   **It is suggseted to right-click and copy each link to avoid mistakenly including any leading/trailing spaces.**
-   **If you do select, copy and paste the links, be very careful to avoid selecing any leading or trailing spaces as the package install will error.**
+   **It is suggested to right-click and copy each link to avoid mistakenly including any leading/trailing spaces.**
+   **If you do select, copy and paste the links, be very careful to avoid selecting any leading or trailing spaces as the package install will error.**
 
    **Each package will have an Update button once installed that can be used to bring the package to its latest version, as needed.  If the Update button is not visible, re-adding the package from the git URL will act as an upgrade.**  
 
